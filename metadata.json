@@ -1,0 +1,6 @@
+{
+  "name": "DREAM_TV Redesign Studio",
+  "description": "استوديو تفاعلي يعرض ثلاثة تصاميم عصرية لتحسين واجهة Google TV على جهاز DREAM_TV بنظام Android TV 14 مع محاكاة الريموت ودليل ADB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

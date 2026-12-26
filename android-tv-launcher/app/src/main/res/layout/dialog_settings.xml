@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="540dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_glass_dialog"
+    android:orientation="vertical"
+    android:padding="26dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/settings_title"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="18dp"
+        android:text="@string/settings_guarantee"
+        android:textColor="#B834D399"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/rowWallpapers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_tv_row_selector"
+        android:focusable="true"
+        android:padding="14dp"
+        android:text="@string/setting_wallpapers"
+        android:textColor="@color/nav_text_selector"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/rowTheme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_tv_row_selector"
+        android:focusable="true"
+        android:padding="14dp"
+        android:text="@string/setting_theme"
+        android:textColor="@color/nav_text_selector"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/rowLanguage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_tv_row_selector"
+        android:focusable="true"
+        android:padding="14dp"
+        android:text="@string/setting_lang"
+        android:textColor="@color/nav_text_selector"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/rowHomeHold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_tv_row_selector"
+        android:focusable="true"
+        android:padding="14dp"
+        android:text="@string/setting_home_hold"
+        android:textColor="@color/nav_text_selector"
+        android:textSize="14sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        android:background="#22FFFFFF" />
+
+    <TextView
+        android:id="@+id/rowSystemSettings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_tv_row_selector"
+        android:focusable="true"
+        android:padding="14dp"
+        android:text="@string/setting_system"
+        android:textColor="@color/nav_text_selector"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/rowWirelessDebug"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_tv_row_selector"
+        android:focusable="true"
+        android:padding="14dp"
+        android:text="@string/setting_debug"
+        android:textColor="@color/nav_text_selector"
+        android:textSize="14sp" />
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#000000</color>
+    <color name="surface_glass">#20FFFFFF</color>
+    <color name="surface_glass_dark">#8A0C0E13</color>
+    <color name="surface_graphite">#B0121418</color>
+    <color name="stroke_glass">#38FFFFFF</color>
+    <color name="stroke_focus">#F0FFFFFF</color>
+    <color name="text_primary">#F5F5F7</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_muted">#78FFFFFF</color>
+    <color name="accent_sky">#38BDF8</color>
+    <color name="accent_emerald">#34D399</color>
+    <color name="accent_rose">#FB7185</color>
+</resources>

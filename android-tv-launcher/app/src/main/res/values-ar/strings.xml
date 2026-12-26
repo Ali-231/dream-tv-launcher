@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DREAM_TV الرئيسية</string>
+    <string name="accessibility_service_label">مبدّل تطبيقات DREAM_TV</string>
+    <string name="accessibility_service_desc">الضغط المطوّل على زر المنزل لمدة ثانية كاملة يفتح مبدّل التطبيقات السريع، والضغطة الواحدة تعود للرئيسية.</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_debugging">التصحيح</string>
+    <string name="continue_watching">أكمل المشاهدة</string>
+    <string name="press_down_apps">اضغط ↓ للانتقال للتطبيقات</string>
+    <string name="watch_next_empty">ابدأ بمشاهدة أي محتوى في YouTube أو Netflix ليظهر هنا تلقائيًا.</string>
+    <string name="hint_apps">اضغط مطوّلاً على OK للتثبيت أو الحذف · مطوّل على المنزل (ثانية) لتبديل التطبيقات</string>
+    <string name="pin_to_top">تثبيت في أعلى القائمة</string>
+    <string name="unpin_from_top">إلغاء التثبيت من الأعلى</string>
+    <string name="app_info">معلومات التطبيق</string>
+    <string name="uninstall_app">حذف التطبيق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="app_switcher_title">مبدّل التطبيقات السريع</string>
+    <string name="app_switcher_sub">انتقل مباشرة بين التطبيقات دون الرجوع للرئيسية</string>
+    <string name="clear_all">إغلاق الكل</string>
+    <string name="no_recent_apps">لا توجد تطبيقات مفتوحة بعد — افتح أي تطبيق من الرئيسية.</string>
+    <string name="settings_title">إعدادات DREAM_TV</string>
+    <string name="settings_guarantee">جميع إعدادات Android TV 14 الأصلية تبقى محفوظة في مكانها دون حذف أو استبعاد.</string>
+    <string name="setting_wallpapers">الخلفيات السينمائية (10)</string>
+    <string name="setting_theme">طابع التصميم</string>
+    <string name="setting_lang">اللغة (العربية / English)</string>
+    <string name="setting_system">فتح إعدادات النظام الأصلية</string>
+    <string name="setting_debug">فتح تصحيح الأخطاء اللاسلكي والمطوّر</string>
+    <string name="setting_home_hold">تفعيل ضغطة المنزل (ثانية) لمبدّل التطبيقات</string>
+    <string name="theme_glass">زجاج سائل</string>
+    <string name="theme_cinematic">أوبسيديان</string>
+    <string name="theme_minimal">جرافيت</string>
+    <string name="wallpaper_gallery_title">الخلفيات السينمائية (10)</string>
+    <string name="pinned_msg">تم التثبيت في أعلى القائمة</string>
+    <string name="unpinned_msg">تم إلغاء التثبيت</string>
+    <string name="removed_recent">تم الإغلاق من قائمة المفتوحة</string>
+    <string name="cleared_recent">تم إغلاق جميع التطبيقات المفتوحة</string>
+</resources>
